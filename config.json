@@ -1,0 +1,14 @@
+{
+  "note": "Update settings for the BirrWise apps. latest = gentle reminder, min = must update (blocks the app). Raise them only after the new version is published.",
+  "android": {
+    "minVersionCode": 1,
+    "latestVersionCode": 13,
+    "updateUrl": "https://github.com/abicakeu-a11y/birrwise/releases/latest"
+  },
+  "ios": {
+    "minVersion": "1.0",
+    "latestVersion": "1.0",
+    "updateUrl": "https://apps.apple.com/app/idXXXXXXXXXX"
+  },
+  "message": "A new version of BirrWise is ready, with fixes and new features."
+}
